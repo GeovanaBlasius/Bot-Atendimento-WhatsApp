@@ -1,0 +1,18 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente (segredos)
+.env
+.env.*
+!.env.example
+
+# Sessão e cache do whatsapp-web.js (contêm o login do WhatsApp)
+session/
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Logs e sistema
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
